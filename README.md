@@ -1,23 +1,11 @@
-"# OIBSIP" 
-Temperature Converter
+# OIBSIP
 
-Oasis Infobyte internship, Web Development and Designing, Level 1, Task 3.
+Oasis Infobyte internship tasks: Web Development and Designing, Level 1.
 
-Tech Stack
+| Task | Project | Tech |
+|---|---|---|
+| 1 | [Landing Page](./WebDev-L1-LandingPage) | HTML, CSS |
+| 2 | [Portfolio](./WebDev-L1-Portfolio) | React |
+| 3 | [Temperature Converter](./WebDev-L1-TemperatureConverter) | HTML, CSS, JavaScript |
 
-HTML5, CSS3, JavaScript (Vanilla)
-
-Features
-Converts between Celsius, Fahrenheit and Kelvin
-Shows all three units together
-Error message for empty or non-numeric input
-Absolute zero check
-Centred, responsive layout
-How to Run
-
-Open index.html in any browser.
-
-Formulas
-F = C × 9/5 + 32
-C = (F − 32) × 5/9
-K = C + 273.15
+**Intern:** Shalu Yadav
