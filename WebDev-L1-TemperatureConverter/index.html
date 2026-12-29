@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="box">
+    <h1>Temperature Converter</h1>
+    <p class="sub">Celsius, Fahrenheit and Kelvin</p>
+
+    <form id="form" novalidate>
+      <label for="temp">Temperature</label>
+      <input type="text" id="temp" inputmode="text" placeholder="e.g. 37" autocomplete="off">
+
+      <label for="unit">Input unit</label>
+      <select id="unit">
+        <option value="C">Celsius (°C)</option>
+        <option value="F">Fahrenheit (°F)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
+
+      <button type="submit">Convert</button>
+    </form>
+
+    <p id="error" class="error" role="alert"></p>
+
+    <div class="results" aria-live="polite">
+      <div><span>Celsius</span><strong id="c">-- °C</strong></div>
+      <div><span>Fahrenheit</span><strong id="f">-- °F</strong></div>
+      <div><span>Kelvin</span><strong id="k">-- K</strong></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
